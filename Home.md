@@ -13,20 +13,20 @@ TODO by 10 August:
 
 ```mermaid
 classDiagram
-    Food *-- Ingredient
-    Food *-- Step
-    Food *-- Image
+    Cuisine *-- Ingredient
+    Cuisine *-- Step
+    Cuisine *-- Image
 
     Ingredient *-- Image
     
     Step *-- Image
 
-    Food : +String       Name
-    Food : +String       Description
-    Food : +[]String     Tags
-    Food : +[]Ingredient Ingredients
-    Food : +[]Step       Steps
-    Food : +[]Image      Images
+    Cuisine : +String       Name
+    Cuisine : +String       Description
+    Cuisine : +[]String     Tags
+    Cuisine : +[]Ingredient Ingredients
+    Cuisine : +[]Step       Steps
+    Cuisine : +[]Image      Images
 
     Ingredient : +String  Name
     Ingredient : +String  Description
