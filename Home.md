@@ -12,40 +12,32 @@ TODO by 10 August:
 # Schema
 
 ```mermaid
-graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
+classDiagram
+    Food *-- Ingredient
+    Food *-- Step
+    Food *-- Image
+
+    Ingredient *-- Image
+    
+    Step *-- Image
+
+    Food : +String       Name
+    Food : +String       Description
+    Food : +[]String     Tags
+    Food : +[]Ingredient Ingredients
+    Food : +[]Step       Steps
+    Food : +[]Image      Images
+
+    Ingredient : +String  Name
+    Ingredient : +String  Description
+    Ingredient : +[]Image Images
+
+
+    Step : +String  Title
+    Step : +String  Description
+    Step : +[]Image Images
+
+    Image : +String Title
+    Image : +String Description
+    Image : +String Link
 ```
-
-## Food
-
-- Name
-- Description
-- Ingredients
-- Steps
-- Images
-- One or more Tags (for categories etc)
-
-## Ingredient
-
-- 
-
-## Steps
-
-- Title
-- Description
-- Images
-
-## Image
-
-- Title
-- Description
-- Link
-
-***
-
-***
-
-***
