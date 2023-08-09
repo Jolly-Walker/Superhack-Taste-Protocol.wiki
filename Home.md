@@ -1,3 +1,5 @@
+
+***
 Welcome to the Superhack-Taste-Protocol wiki!
 
 
@@ -7,7 +9,15 @@ TODO by 10 August:
 3. Research on IPFS (How to write to IPFS) [Zen] - https://docs.ipfs.tech/
 
 
-# Schema:
+# Schema
+
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
 
 ## Food
 
@@ -33,3 +43,9 @@ TODO by 10 August:
 - Title
 - Description
 - Link
+
+***
+
+***
+
+***
