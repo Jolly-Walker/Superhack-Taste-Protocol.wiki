@@ -7,9 +7,10 @@ TODO by 10 August:
 3. Research on IPFS (How to write to IPFS) [Zen] - https://docs.ipfs.tech/
 
 
-Schema:
+# Schema:
 
-Food
+## Food
+
 - Name
 - Description
 - Ingredients
@@ -17,15 +18,18 @@ Food
 - Images
 - One or more Tags (for categories etc)
 
-Ingredient
+## Ingredient
+
 - 
 
-Steps
+## Steps
+
 - Title
 - Description
 - Images
 
-Image
+## Image
+
 - Title
 - Description
 - Link
